@@ -11,7 +11,7 @@
 
 ## Why this repo exists
 
-`rossaddison/invoice` already integrates 17 payment gateways and a full
+`rossaddison/invoice` already integrates 15 payment gateways and a full
 guest invoice-payment page — everything a storefront's checkout needs.
 Rather than build a storefront's own payment code, this app is a thin
 front door: it owns the product listing and cart, then hands off to
@@ -45,7 +45,7 @@ front door: it owns the product listing and cart, then hands off to
    depended on.
 5. This app 302s the customer's own browser to that link. It lands them
    already logged in on `invoice`, at their invoice's own view/pay page —
-   the same page every other invoice recipient already uses, all 17
+   the same page every other invoice recipient already uses, all 15
    gateways included, zero new payment code written here.
 
 ## What's built (v1 scope, and beyond it)
